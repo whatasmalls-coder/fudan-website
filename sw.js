@@ -41,12 +41,12 @@ const PRECACHE_URLS = [
   '/js/stops-coords.json',
   // fonts:precache:start
   '/fonts/NotoSansTC-400-700-all.c338f87c.woff2',
-  '/fonts/NotoSansTC-400-all.7a6f8a00.woff2',
-  '/fonts/NotoSansTC-500-all.37cd29b0.woff2',
-  '/fonts/NotoSansTC-700-all.82831591.woff2',
+  '/fonts/NotoSansTC-400-all.f27dfad6.woff2',
+  '/fonts/NotoSansTC-500-all.fb378bad.woff2',
+  '/fonts/NotoSansTC-700-all.ee8ddfcb.woff2',
   '/fonts/NotoSerifTC-600-700-all.11511619.woff2',
-  '/fonts/NotoSerifTC-600-all.33335487.woff2',
-  '/fonts/NotoSerifTC-700-all.6343cedc.woff2',
+  '/fonts/NotoSerifTC-600-all.ae800e2f.woff2',
+  '/fonts/NotoSerifTC-700-all.a843309c.woff2',
   // fonts:precache:end
 ];
 
